@@ -28,4 +28,4 @@ The automation covers the complete user flow:
 
 ---
 
-## 📂 Project Structure
+ 
